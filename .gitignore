@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+models/
+*.pth
+*.pt
+*.zip
+DL4NLP2026-*.pdf
